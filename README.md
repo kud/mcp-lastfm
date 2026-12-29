@@ -32,8 +32,6 @@ Or install as a Claude plugin from the kud marketplace:
 /plugin install lastfm@kud
 ```
 
-> npm publish is pending — until `@kud/mcp-lastfm` lands on the registry, install from source (see [Development](#development)).
-
 ### Getting an API key
 
 1. Go to [last.fm/api/account/create](https://www.last.fm/api/account/create) (you'll need to be signed in to a Last.fm account).
